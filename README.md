@@ -7,7 +7,7 @@ Replication code, Source Data and Supplementary Data for
 The study links a 2025 survey of 1,586 self-reported DC fast charging sessions in the United States and Canada with the commercial amenities within 250 m of each charging location, and estimates a two-part hurdle model of ancillary spending (whether anything was spent, and how much).
 
 * Code archive (Zenodo): [![DOI](https://zenodo.org/badge/1442414483.svg)](https://doi.org/10.5281/zenodo.23877269)
-* Data (Dryad): https://doi.org/10.5061/dryad.v15dv42bb
+* Data: [https://doi.org/10.5061/dryad.v15dv42bb](https://doi.org/10.5281/zenodo.24695801)
 
 ## Quick start
 
@@ -43,7 +43,7 @@ All outputs are written to `outputs/` (`tables/`, `figures/`, `source_data/`, `s
 
 ## Data
 
-No survey data are distributed with the code. Download the public dataset (`filtered_dataset_public.csv`, N = 1,586 sessions, with a variable dictionary) from Dryad and save it in `data/`; the scripts read it directly. See [`data/README.md`](data/README.md) for the variables.
+No survey data are distributed with the code. Download the public dataset (`filtered_dataset_public.csv`, N = 1,586 sessions, with a variable dictionary) from Zenodo and save it in `data/`; the scripts read it directly. See [`data/README.md`](data/README.md) for the variables.
 
 The public file is de-identified (the Dryad README lists each step):
 
